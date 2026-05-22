@@ -1,0 +1,7 @@
+Usecase: ingame
+Name: 4K Mania Key Overlay
+Author: calcishard
+CompatibleWith: tosu
+Version: 1.0.0
+Resolution: 264x492
+Notes: mania key overlay for 4k

@@ -1,0 +1,95 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background: transparent;
+    font-family: Arial, sans-serif;
+}
+
+#overlay {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#container {
+    display: flex;
+    gap: 8px;
+}
+
+#kpsCounter {
+    margin-top: 8px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-shadow: 0 0 6px black;
+}
+
+.lane {
+    position: relative;
+    width: 60px;
+    height: 460px;
+    background: rgba(255,255,255,0.04);
+    border-radius: 8px;
+    overflow: hidden;
+
+    contain: layout paint style;
+    transform: translateZ(0);
+
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        transparent 0px,
+        black 75px,
+        black 100%
+    );
+
+    mask-image: linear-gradient(
+        to bottom,
+        transparent 0px,
+        black 75px,
+        black 100%
+    );
+}
+
+.note {
+    position: absolute;
+    bottom: 42px;
+    width: 100%;
+    height: 1px;
+    background: white;
+    opacity: 0.9;
+    border-radius: 8px;
+    pointer-events: none;
+
+    will-change: transform, height;
+    transform: translate3d(0, 0, 0);
+}
+
+.key {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 42px;
+    background: rgba(20,20,20,0.95);
+    border-top: 2px solid white;
+
+    color: white;
+    font-size: 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    z-index: 10;
+    transform: translateZ(0);
+}
+
+.active .key {
+    background: white;
+    color: black;
+}

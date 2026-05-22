@@ -1,0 +1,34 @@
+[
+    {
+        "uniqueID": "keyLabel1",
+        "type": "text",
+        "title": "Key 1 label",
+        "description": "Text shown on the first key.",
+        "options": "",
+        "value": "D"
+    },
+    {
+        "uniqueID": "keyLabel2",
+        "type": "text",
+        "title": "Key 2 label",
+        "description": "Text shown on the second key.",
+        "options": "",
+        "value": "F"
+    },
+    {
+        "uniqueID": "keyLabel3",
+        "type": "text",
+        "title": "Key 3 label",
+        "description": "Text shown on the third key.",
+        "options": "",
+        "value": "J"
+    },
+    {
+        "uniqueID": "keyLabel4",
+        "type": "text",
+        "title": "Key 4 label",
+        "description": "Text shown on the fourth key.",
+        "options": "",
+        "value": "K"
+    }
+]
